@@ -113,7 +113,7 @@
 .background-kaj {
     width: 95%;
     background-color: rgba(235, 228, 221, 0.104);
-    padding: 200px 30px;
+    padding: 100px 30px;
 }
 
 .background-kaj>h2 {
@@ -172,12 +172,12 @@
     }
 
     .background-kaj>h2 {
-        width: 90%;
+        width: 98%;
 
     }
 
     .background-kaj>p {
-        width: 90%;
+        width: 98%;
     }
 
     .btn-btn {
@@ -197,7 +197,7 @@
 
 .name-name >h2{
     text-align: center;
-    padding: 20px 0px;
+    padding: 40px 0px;
     font-size: 40px;
     color: brown;
 }
@@ -256,12 +256,15 @@
  }
  @media screen  and (max-width:1024px){
     .main-div-third{
-        width: 95%;
+        width: 90%;
     }
     .main-box{
         display: grid;
-        grid-template-columns: repeat(1,1fr);
+        grid-template-columns: repeat(2,1fr);
         margin: auto;
+    }
+    .main-box{
+        gap: 6px;
     }
  }
  @media screen  and (max-width:425px){
@@ -288,6 +291,9 @@
     }
     .box{
         width: 80%;
+    }
+    .name-name >h2{
+           font-size: 20px;
     }
  }
 
