@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.back-color {
+    background-color: black;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(14, 11, 11);
+    width: 70%;
+    margin: auto;
+}
+
+.navber>ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    color: aliceblue;
+    font-weight: 500;
+    margin-left: 150px;
+}
+
+.navber>ul>li:hover {
+    color: brown;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.navber>ul>li {
+    transition: 1s;
+}
+
+.image-nav {
+    margin-left: 100px
+}
+
+.btn {
+    margin-right: 100px;
+
+
+}
+
+.navber>i {
+    font-size: 30px;
+    color: aliceblue;
+    display: none;
+}
+
+.btn>button {
+    padding: 10px 20px;
+    gap: 30px;
+    font-size: 20px;
+    border-radius: 6px;
+    border: none;
+    transition: 1s;
+}
+
+.btn>button:hover {
+    background-color: rgb(4, 54, 134);
+    color: rgb(255, 255, 255);
+    transition: 1s;
+    cursor: pointer;
+}
+
+
+
+@media screen and (max-width:1024px) {
+    .navber>ul {
+        display: none;
+    }
+
+    .btn {
+        display: none;
+    }
+
+    .navber>i {
+        display: block;
+    }
+
+    .image-nav {
+        margin-left: -6px;
+    }
+
+    .navigation {
+        width: 90%;
+    }
+}
+
+/* <!-- backgroud omage kaj korbno akhon --> */
+
+
+
+.back-ground-image {
+    background-image: url(./image/marwan-28HcTG9AMSE-unsplash.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.backgroud-img-img {
+    width: 70%;
+    margin: auto;
+}
+
+.background-kaj {
+    width: 95%;
+    background-color: rgba(235, 228, 221, 0.104);
+    padding: 200px 30px;
+}
+
+.background-kaj>h2 {
+    font-size: 30px;
+    color: brown;
+    width: 40%;
+}
+
+.background-kaj>p {
+    width: 40%;
+    margin-top: 40px;
+    color: rgb(249, 248, 248);
+}
+
+.btn-btn {
+    padding: 10px 25px;
+    margin-top: 50px;
+    background-color: rgb(71, 17, 17);
+    color: aliceblue;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    transition: 1s;
+}
+
+.btn-btn:hover {
+    background-color: azure;
+    color: black;
+    transition: 1s;
+}
+
+@media screen and (max-width:1024px) {
+    .background-kaj {
+        width: 90%;
+        margin: auto;
+        padding: -20px 0px;
+    }
+
+    .background-kaj>h2 {
+        width: 70%;
+    }
+
+    .background-kaj>p {
+        width: 70%;
+    }
+
+    .btn-btn {
+        margin-top: 120px;
+    }
+}
+
+@media screen and (max-width:425px) {
+    .background-kaj {
+        width: 80%;
+        margin: auto;
+    }
+
+    .background-kaj>h2 {
+        width: 90%;
+
+    }
+
+    .background-kaj>p {
+        width: 90%;
+    }
+
+    .btn-btn {
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width:425px) {
+
+    .backgroud-img-img {
+        width: 100%;
+        margin: auto
+    }
+}
+
+  /* <!-- new section kaj korbo --> */
+
+.name-name >h2{
+    text-align: center;
+    padding: 20px 0px;
+    font-size: 40px;
+    color: brown;
+}
+  .main-div-third{
+    width: 70%;
+    background-color: azure;
+    margin: auto;
+    margin-bottom: 50px;
+  }
+  .main-box{
+    display: flex;
+    align-items: center;
+    margin: auto;
+   
+  }
+  .box{
+    border: 1px solid rgba(255, 0, 0, 0.01);
+    width: 25%;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 4px;
+    background-color: rgba(63, 184, 225, 0.59);
+  }
+  .box:hover{
+    box-shadow: 7px 7px 10px rgb(214, 4, 4);
+    transform: scale(1.02);
+  }
+ .box>i{
+    font-size: 30px;
+    border: 1px solid rgba(196, 193, 193, 0.224);
+    padding: 10px;
+    border-radius: 50%;
+    background-color:rgb(3, 50, 60) ;
+    color: rgb(234, 8, 20);
+ }
+ .box>h3{
+    font-size: 25px;
+    margin: 5px;
+ }
+ .box>p{
+    margin: 13px 0px;
+ }
+
+ @media screen  and (max-width:1024px){
+    .main-div-third{
+        width: 90%;
+    }
+    .main-box{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .box{
+        width: 90%;
+    }
+ }
+ @media screen  and (max-width:1024px){
+    .main-div-third{
+        width: 95%;
+    }
+    .main-box{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        margin: auto;
+    }
+ }
+ @media screen  and (max-width:425px){
+    .main-div-third{
+        width: (100% - 2%);
+    }
+    .main-box{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        margin: auto;
+    }
+    .box{
+        width: 84%;
+    }
+ }
+ @media screen  and (max-width:320px){
+    .main-div-third{
+        width: (100% - 2%);
+    }
+    .main-box{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        margin: auto;
+    }
+    .box{
+        width: 80%;
+    }
+ }
+
+ /* <!-- new section kaj korbo forth --> */
+
+
